@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Gold Zakat Calculator</string>
+    <string name="weight_hint">Gold Weight (grams)</string>
+    <string name="value_hint">Current Gold Value per gram (RM)</string>
+    <string name="type_prompt">Select Gold Category:</string>
+    <string name="keep">Keep (Uruf = 85g)</string>
+    <string name="wear">Wear (Uruf = 200g)</string>
+    <string name="calculate">Calculate Zakat</string>
+    <string name="reset">Reset</string>
+    <string name="total_value_label">Total Gold Value: RM %.2f</string>
+    <string name="zakat_payable_label">Zakat Payable Value: RM %.2f</string>
+    <string name="total_zakat_label">Total Zakat: RM %.2f</string>
+    <string name="share">Share</string>
+    <string name="about">About</string>
+
+    <!-- About Page Strings -->
+    <string name="dev_name">Developer: Nur Hanis Sofea Binti Zainal Akmar</string>
+    <string name="dev_id">Student ID: 2025161819</string>
+    <string name="programme">Programme: CDCS251</string>
+    <string name="copyright">© 2024 Gold Zakat Calculator. All Rights Reserved.</string>
+    <string name="github_url">https://github.com/yourusername/GoldZakatCalculator</string>
+
+    <string name="instructions">Enter the weight and current price to estimate your gold zakat.</string>
+    <string name="error_input">Please enter valid weight and price.</string>
+    <string name="share_text">Check out this Gold Zakat Calculator app: https://github.com/yourusername/GoldZakatCalculator</string>
+</resources>
